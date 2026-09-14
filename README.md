@@ -4,6 +4,8 @@
 **Tools:** Python, Pandas, Excel, IBM Cognos Analytics  
 **Focus:** Data analysis, business intelligence, dashboarding, comparative analysis, and data storytelling
 
+**Note** Dataset availability: The original Stack Overflow survey dataset used for this capstone is not included in this repository due to its large file size. The analysis, visualizations, and findings are based on the course-provided dataset used during the IBM Data Analyst Professional Certificate capstone.
+
 ## Project overview
 
 This capstone analyzes **Stack Overflow developer survey data** to compare the technologies developers currently use with the technologies they want to work with next, while also exploring the demographic profile of respondents.
