@@ -1,0 +1,19 @@
+# Survey data (160 MB, too big for GitHub)
+survey_data.csv
+data/
+
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Editors and system files
+.vscode/
+.idea/
+.DS_Store
